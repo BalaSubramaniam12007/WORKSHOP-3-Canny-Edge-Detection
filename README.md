@@ -51,8 +51,7 @@ plt.show()
 
 ## Output
 
-<img width="742" height="426" alt="download" src="https://github.com/user-attachments/assets/70697924-d9bf-41ab-9faa-ddb9caca7e62" />
-
+<img width="794" height="394" alt="image" src="https://github.com/user-attachments/assets/58ab511e-7ce3-4073-9d3d-359b445e98a6" />
 
 ## Result
 The Canny Edge Detection algorithm was successfully implemented using OpenCV. The grayscale input image was denoised using a Gaussian blur, and the edges of the objects (facial features, hair, and clothing outline) were accurately detected and highlighted in the output image, thereby verifying the working of the Canny edge detection technique.
