@@ -1,6 +1,7 @@
 # Workshop-3 — Canny Edge Detection
 
 **Name:** BALASUBRAMANIAM L
+
 **Register No:** 212224240020
 
 ## Aim
